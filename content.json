@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-11-23",
+  "updatedAt": "2026-11-30",
   "questions": [
     {
       "id": "w001",
@@ -1023,6 +1023,283 @@
       "addedAt": "2026-11-23",
       "sources": [
         "https://maily.so/trendaword/posts/d5ryyyk8r1w"
+      ]
+    },
+    {
+      "id": "w042",
+      "type": "meaning",
+      "category": "word",
+      "term": "딸깍",
+      "prompt": "이 말, 무슨 뜻일까요?",
+      "context": "\"보고서요? AI한테 시켰더니 딸깍이던데요.\"",
+      "options": [
+        "문을 조용히 닫는 것",
+        "시계가 멈춰서 시간이 안 가는 것",
+        "새 키보드를 길들이는 것",
+        "AI에게 맡겨 클릭 몇 번에 일이 뚝딱 끝나는 것"
+      ],
+      "answer": 3,
+      "explain": {
+        "meaning": "AI에게 맡겨 클릭 몇 번에 일이 뚝딱 끝나는 것",
+        "origin": "원래는 버튼을 누를 때 나는 소리예요. AI 시대에 일이 쉽게 해결되는 모습을 빗대는 말이 됐어요. 결과물을 깎아내릴 때도 쓰여서 말투에 주의가 필요해요.",
+        "example": "\"이 작업이 딸깍으로 끝난다고?\""
+      },
+      "status": "hot",
+      "addedAt": "2026-11-30",
+      "sources": [
+        "https://sgsg.hankyung.com/article/202610081687m"
+      ]
+    },
+    {
+      "id": "w045",
+      "type": "meaning",
+      "category": "word",
+      "term": "젤꾸",
+      "prompt": "이 말, 무슨 뜻일까요?",
+      "context": "\"이번 주말에 동대문 가서 젤꾸하자!\"",
+      "options": [
+        "젤리를 쌓아 올려 꾸미는 간식",
+        "젤 네일을 집에서 바르는 것",
+        "젤리슈즈에 리본이나 참을 달아 꾸미는 것",
+        "젤리처럼 말랑한 물건을 모으는 것"
+      ],
+      "answer": 2,
+      "explain": {
+        "meaning": "젤리슈즈에 리본, 참, 비즈 같은 장식을 달아 나만의 신발로 만드는 것",
+        "origin": "'젤리슈즈 꾸미기'를 줄인 말이에요. 2000년대 감성이 다시 인기를 끌며 퍼졌어요.",
+        "example": "\"젤꾸 재료 사러 가자.\""
+      },
+      "status": "hot",
+      "addedAt": "2026-11-30",
+      "sources": [
+        "https://v.daum.net/v/20260608171402179",
+        "https://www.newsis.com/view/NISX20260528_0003647257"
+      ]
+    },
+    {
+      "id": "w046",
+      "type": "meaning",
+      "category": "word",
+      "term": "발가사리",
+      "prompt": "이 말, 무슨 뜻일까요?",
+      "context": "\"바닷가에서 우리 강아지 발가사리 됐어ㅋㅋ\"",
+      "options": [
+        "강아지가 모래 위에서 발가락을 활짝 편 모습",
+        "바다에서 건져 올린 작은 불가사리",
+        "발이 시려워 웅크린 모습",
+        "발톱을 깎고 난 뒤의 모습"
+      ],
+      "answer": 0,
+      "explain": {
+        "meaning": "강아지가 모래 위에서 발가락을 쫙 편 모습을 귀엽게 부르는 말",
+        "origin": "'발'과 '불가사리'를 합친 말이에요. 바닷가 사진에 자주 붙어요.",
+        "example": "\"발가사리 된 우리 집 강아지 보세요.\""
+      },
+      "status": "rising",
+      "addedAt": "2026-11-30",
+      "sources": [
+        "https://maily.so/trendaword/posts/vpzlnmynrk9"
+      ]
+    },
+    {
+      "id": "w047",
+      "type": "meaning",
+      "category": "word",
+      "term": "뒷공부",
+      "prompt": "이 말, 무슨 뜻일까요?",
+      "context": "\"안 한다더니 성적 올랐네? 뒷공부했구나.\"",
+      "options": [
+        "시험이 끝난 뒤에 하는 복습",
+        "뒷자리에서 하는 모둠 공부",
+        "늦은 밤까지 이어지는 학원 수업",
+        "겉으로는 안 하는 척하고 몰래 하는 공부"
+      ],
+      "answer": 3,
+      "explain": {
+        "meaning": "겉으로는 놀거나 안 하는 척하면서 몰래 하는 공부",
+        "origin": "시험 기간에 자주 쓰는 말로, 친구를 가볍게 놀릴 때 써요. 덕질에서 응용하기도 해요.",
+        "example": "\"공부 안 했다더니 완전 뒷공부 장인이네.\""
+      },
+      "status": "rising",
+      "addedAt": "2026-11-30",
+      "sources": [
+        "https://www.careet.net/1895",
+        "https://maily.so/trendaword/posts/5xrx8qlyo2v"
+      ]
+    },
+    {
+      "id": "m010",
+      "type": "meaning",
+      "category": "meme",
+      "term": "L을 가져가",
+      "prompt": "이 말, 무슨 뜻일까요?",
+      "context": "게임에서 진 친구에게 \"L을 가져가~\"",
+      "options": [
+        "라면을 가져가라는 말",
+        "큰 사이즈 옷을 가져가라는 말",
+        "졌으니 패배를 인정하라는 말",
+        "다음 게임 순서를 양보하라는 말"
+      ],
+      "answer": 2,
+      "explain": {
+        "meaning": "졌으면 패배를 인정하라는 말",
+        "origin": "게임 포트나이트의 'Take the L'(L은 Loss, 패배) 이모트에서 왔어요. 한 로블록스 유튜버의 억양과 동작이 더해져 챌린지로 퍼졌어요.",
+        "example": "\"이번엔 내가 이겼다, L을 가져가~\""
+      },
+      "status": "rising",
+      "addedAt": "2026-11-30",
+      "sources": [
+        "https://maily.so/trendaword/posts/92zen988zep",
+        "https://careet.net/2008"
+      ]
+    },
+    {
+      "id": "m011",
+      "type": "meaning",
+      "category": "meme",
+      "term": "고맙투우사",
+      "prompt": "이 말, 무슨 뜻일까요?",
+      "context": "\"도와줘서 고맙투우사~\"",
+      "options": [
+        "'고맙다'와 '투우사'를 엮어 장난스럽게 고맙다고 하는 말",
+        "고마운 마음을 담아 선물하는 투우 티켓",
+        "고맙지 않다고 비꼬는 말",
+        "투우 경기를 보러 가자는 말"
+      ],
+      "answer": 0,
+      "explain": {
+        "meaning": "'고맙다'와 '투우사'를 엮어 장난스럽게 고맙다고 하는 말",
+        "origin": "일본 개그 콤비 COWCOW의 틱톡 사운드에서 나온 말장난 '아리가토규시'를 한국식으로 옮긴 말이에요. 빨간 겉옷을 건네며 이 말을 하면 상대가 소처럼 달려드는 상황극으로 퍼졌어요.",
+        "example": "\"커피 사 줘서 고맙투우사!\""
+      },
+      "status": "hot",
+      "addedAt": "2026-11-30",
+      "sources": [
+        "https://maily.so/trendaword/posts/10z39gklzlw"
+      ]
+    },
+    {
+      "id": "w050",
+      "type": "meaning",
+      "category": "word",
+      "term": "늙크크",
+      "prompt": "이 말, 무슨 뜻일까요?",
+      "context": "\"요즘 유행을 모르다니 나 완전 늙크크네.\"",
+      "options": [
+        "요즘 유행이나 감각에 뒤처진 사람을 장난스럽게 이르는 말",
+        "아주 오래된 가게를 칭찬하는 말",
+        "나이가 많은 분께 쓰는 존칭",
+        "크게 웃는 소리를 흉내 낸 말"
+      ],
+      "answer": 0,
+      "explain": {
+        "meaning": "요즘 유행이나 감각에 뒤처진 사람을 장난스럽게 이르는 말",
+        "origin": "'영크크'의 반대말로 만든 말이에요. 친하지 않은 사이에서 남에게 쓰면 조롱으로 들릴 수 있어요.",
+        "example": "\"이 밈을 몰랐다니, 나 늙크크인가 봐.\""
+      },
+      "status": "rising",
+      "addedAt": "2026-11-30",
+      "sources": [
+        "https://v.daum.net/v/XD5dikOcGZ?f=p"
+      ]
+    },
+    {
+      "id": "m012",
+      "type": "whatis",
+      "category": "meme",
+      "term": "측측측면샷",
+      "prompt": "이게 뭐게?",
+      "context": "눈썹 옆 관자놀이 쪽에 카메라를 바짝 대고 0.5배 광각으로 찍는 사진 스타일. 인스타그램 릴스에서 유행했어요.",
+      "options": [
+        "측측측면샷",
+        "거울 셀카",
+        "하이앵글샷",
+        "인생네컷"
+      ],
+      "answer": 0,
+      "explain": {
+        "meaning": "스마트폰을 눈썹 옆에 바짝 대고 0.5배 광각으로 찍는 사진",
+        "origin": "0.5배 광각으로 관자놀이 옆에서 찍는 영상이 인스타그램 릴스에서 퍼졌고, 한 매거진이 '측측측면샷'이라고 소개하면서 이름이 굳었어요.",
+        "example": "\"0.5배로 측측측면샷 찍어 줄게.\""
+      },
+      "status": "rising",
+      "addedAt": "2026-11-30",
+      "sources": [
+        "https://maily.so/trendaword/posts/e9o0yvwlr8w"
+      ]
+    },
+    {
+      "id": "w058",
+      "type": "whatis",
+      "category": "word",
+      "term": "숏셜링",
+      "prompt": "이게 뭐게?",
+      "context": "짧게 모였다가 관계 부담 없이 헤어지는 일회성 모임을 가리키는 말",
+      "options": [
+        "숏셜링",
+        "플래시백",
+        "북클럽",
+        "동창회"
+      ],
+      "answer": 0,
+      "explain": {
+        "meaning": "짧게 모여 함께 시간을 보내고 부담 없이 헤어지는 일회성 모임",
+        "origin": "'숏폼'과 '소셜링'을 합친 말로, 트렌드 매체 캐릿이 이름 붙였어요. 경도·감튀 모임처럼 짧은 일회성 모임이 인기를 끌며 쓰이게 됐어요.",
+        "example": "\"이번 주말엔 감튀 모임 숏셜링 가요.\""
+      },
+      "status": "rising",
+      "addedAt": "2026-11-30",
+      "sources": [
+        "https://www.bizhankook.com/articles/31792.html",
+        "https://www.careet.net/1843"
+      ]
+    },
+    {
+      "id": "w059",
+      "type": "alive",
+      "category": "word",
+      "term": "영크크",
+      "prompt": "이 말, 지금 써도 될까요?",
+      "context": "\"배고프다 영크크~\"",
+      "options": [
+        "지금 쓰는 말이에요",
+        "철 지난 말이에요"
+      ],
+      "answer": 0,
+      "explain": {
+        "meaning": "코르티스 노래 'Young Creator Crew'를 줄인 말로, 정해진 뜻 없이 말끝에 붙여 노는 밈",
+        "origin": "코르티스가 자신들을 정의한 'Young Creator Crew'로 만든 노래가 중독성 있어 X(트위터)와 챌린지로 퍼졌어요.",
+        "example": "\"퇴근하고 싶다 영크크~\""
+      },
+      "status": "hot",
+      "addedAt": "2026-11-30",
+      "sources": [
+        "https://www.koreatimes.co.kr/entertainment/k-pop/20260606/a-typo-became-a-meme-rising-group-cortis-explains-the-viral-charm-behind-its-unusual-lyrics",
+        "https://maily.so/trendaword/posts/g0zmwevkoql"
+      ]
+    },
+    {
+      "id": "w060",
+      "type": "alive",
+      "category": "word",
+      "term": "줴줴이야",
+      "prompt": "이 말, 지금 써도 될까요?",
+      "context": "\"아 줴줴이야~\"",
+      "options": [
+        "지금 쓰는 말이에요",
+        "철 지난 말이에요"
+      ],
+      "answer": 0,
+      "explain": {
+        "meaning": "상황이 끝났다며 체념할 때 쓰는 말",
+        "origin": "게임 용어 GG를 장난스럽게 늘인 말이에요. 게임 방송에서 시작돼 짧은 영상으로 퍼졌고, 지금은 게임 밖에서도 써요.",
+        "example": "\"시험 망했어, 줴줴이야.\""
+      },
+      "status": "rising",
+      "addedAt": "2026-11-30",
+      "sources": [
+        "https://www.wikitree.co.kr/articles/1175274",
+        "https://luckyvicky.moamoang.co.kr/trends/slang/"
       ]
     }
   ],
