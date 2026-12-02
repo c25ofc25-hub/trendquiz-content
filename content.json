@@ -1026,32 +1026,6 @@
       ]
     },
     {
-      "id": "w041",
-      "type": "meaning",
-      "category": "word",
-      "term": "스시자로",
-      "prompt": "이 말, 무슨 뜻일까요?",
-      "context": "\"요즘 일본 가면 다들 스시자로 사 온대.\"",
-      "options": [
-        "일본식 초밥 전문 배달 서비스",
-        "일본에서 사 오는 비만 치료제 마운자로를 가리키는 말",
-        "초밥 가게에서 주는 서비스 메뉴",
-        "일본 여행용 할인 교통권"
-      ],
-      "answer": 1,
-      "explain": {
-        "meaning": "일본에서 사 오는 비만 치료제 마운자로를 가리키는 말",
-        "origin": "스시(초밥)와 마운자로를 합친 말이에요. 우리나라보다 값이 싸다는 이야기가 퍼지며 뉴스에도 나왔어요.",
-        "example": "\"스시자로는 병원 안내를 꼭 확인하고 쓰세요.\""
-      },
-      "status": "hot",
-      "addedAt": "2026-11-30",
-      "sources": [
-        "https://weekly.khan.co.kr/article/202610041846001",
-        "https://www.hankyung.com/article/202610042385i"
-      ]
-    },
-    {
       "id": "w042",
       "type": "meaning",
       "category": "word",
@@ -1073,60 +1047,7 @@
       "status": "hot",
       "addedAt": "2026-11-30",
       "sources": [
-        "https://sgsg.hankyung.com/article/202610081687m",
-        "https://www.yugacrew.com/yugawiki/%EB%94%B8%EA%B9%8D"
-      ]
-    },
-    {
-      "id": "w043",
-      "type": "meaning",
-      "category": "word",
-      "term": "브레인롯",
-      "prompt": "이 말, 무슨 뜻일까요?",
-      "context": "\"숏폼만 보다 보니 완전 브레인롯 왔어.\"",
-      "options": [
-        "시시한 콘텐츠를 너무 많이 봐서 머리가 멍해진 상태",
-        "머리가 맑아지는 휴식",
-        "두뇌 회전이 빨라지는 훈련",
-        "새로 나온 두뇌 게임 이름"
-      ],
-      "answer": 0,
-      "explain": {
-        "meaning": "시시한 콘텐츠를 너무 많이 봐서 머리가 멍해진 상태",
-        "origin": "영어 brain rot(뇌 썩음)에서 왔어요. 옥스퍼드대 출판부가 2024년 올해의 단어로 골랐어요.",
-        "example": "\"밤새 릴스만 봤더니 브레인롯이야.\""
-      },
-      "status": "hot",
-      "addedAt": "2026-11-30",
-      "sources": [
-        "https://www.ytn.co.kr/_ln/0104_202412021640392211",
-        "https://www.segye.com/newsView/20241202515483"
-      ]
-    },
-    {
-      "id": "w044",
-      "type": "meaning",
-      "category": "word",
-      "term": "식스세븐",
-      "prompt": "이 말, 무슨 뜻일까요?",
-      "context": "\"점수 어땠어?\" \"음… 식스세븐.\"",
-      "options": [
-        "6시 7분에 만나자는 약속",
-        "키가 아주 크다는 칭찬",
-        "딱 정해진 뜻 없이 \"그저 그렇다\"는 느낌으로 쓰는 말",
-        "일곱 명 중 여섯 명이 찬성한다는 말"
-      ],
-      "answer": 2,
-      "explain": {
-        "meaning": "정해진 뜻 없이 \"그저 그렇다\"는 느낌으로 쓰는 말",
-        "origin": "래퍼 스크릴라의 노래 'Doot Doot (6 7)'에서 퍼진 밈이에요. 사전들도 뜻을 하나로 못 정할 만큼 쓰임이 다양해요. 어른이나 격식 있는 자리에서는 조심해요.",
-        "example": "\"기분 어때?\" \"식스세븐~\""
-      },
-      "status": "hot",
-      "addedAt": "2026-11-30",
-      "sources": [
-        "https://www.mt.co.kr/world/2025/11/09/2025110615282321202",
-        "https://www.dictionary.com/e/slang/67/"
+        "https://sgsg.hankyung.com/article/202610081687m"
       ]
     },
     {
@@ -1177,8 +1098,7 @@
       "status": "rising",
       "addedAt": "2026-11-30",
       "sources": [
-        "https://maily.so/trendaword/posts/vpzlnmynrk9",
-        "https://www.yugacrew.com/yugawiki/%EB%B0%9C%EA%B0%80%EC%82%AC%EB%A6%AC"
+        "https://maily.so/trendaword/posts/vpzlnmynrk9"
       ]
     },
     {
@@ -1197,7 +1117,7 @@
       "answer": 3,
       "explain": {
         "meaning": "겉으로는 놀거나 안 하는 척하면서 몰래 하는 공부",
-        "origin": "대학생과 학생들 사이에서 쓰이는 말로, 시험 기간에 자주 화제가 돼요. 친구를 가볍게 놀릴 때 써요.",
+        "origin": "시험 기간에 자주 쓰는 말로, 친구를 가볍게 놀릴 때 써요. 덕질에서 응용하기도 해요.",
         "example": "\"공부 안 했다더니 완전 뒷공부 장인이네.\""
       },
       "status": "rising",
@@ -1205,32 +1125,6 @@
       "sources": [
         "https://www.careet.net/1895",
         "https://maily.so/trendaword/posts/5xrx8qlyo2v"
-      ]
-    },
-    {
-      "id": "m009",
-      "type": "meaning",
-      "category": "meme",
-      "term": "미혼앤비혼",
-      "prompt": "이 말, 무슨 뜻일까요?",
-      "context": "\"이 노래 후렴, 자꾸 미혼앤비혼으로 들려ㅋㅋ\"",
-      "options": [
-        "결혼에 대한 설문 결과",
-        "노래 후렴이 한국어처럼 들린다는 데서 나온 밈",
-        "혼자 사는 사람을 위한 모임 이름",
-        "결혼식 축가 제목"
-      ],
-      "answer": 1,
-      "explain": {
-        "meaning": "외국어 노래 후렴이 한국어처럼 들려서 생긴 밈",
-        "origin": "걸그룹 A2O LITE의 'NEON' 후렴 'Neon and beyond'가 '미혼 앤 비혼'처럼 들린다는 반응에서 시작됐어요. '위염 앤 비염' 같은 변형도 나왔어요. 실제 가사와는 달라요.",
-        "example": "\"미혼앤비혼~ 하면서 따라 부르게 돼.\""
-      },
-      "status": "hot",
-      "addedAt": "2026-11-30",
-      "sources": [
-        "https://maily.so/trendaword/posts/xyowydd0z28",
-        "https://www.khan.co.kr/en/article/202610290639037"
       ]
     },
     {
@@ -1249,7 +1143,7 @@
       "answer": 2,
       "explain": {
         "meaning": "졌으면 패배를 인정하라는 말",
-        "origin": "영어 'Take the L'(L은 Loss, 패배)을 옮긴 말이에요. 유튜버의 영상 동작과 말투가 더해져 퍼졌어요.",
+        "origin": "게임 포트나이트의 'Take the L'(L은 Loss, 패배) 이모트에서 왔어요. 한 로블록스 유튜버의 억양과 동작이 더해져 챌린지로 퍼졌어요.",
         "example": "\"이번엔 내가 이겼다, L을 가져가~\""
       },
       "status": "rising",
@@ -1267,73 +1161,21 @@
       "prompt": "이 말, 무슨 뜻일까요?",
       "context": "\"도와줘서 고맙투우사~\"",
       "options": [
-        "투우사 흉내를 내며 장난스럽게 고맙다고 하는 말",
+        "'고맙다'와 '투우사'를 엮어 장난스럽게 고맙다고 하는 말",
         "고마운 마음을 담아 선물하는 투우 티켓",
         "고맙지 않다고 비꼬는 말",
         "투우 경기를 보러 가자는 말"
       ],
       "answer": 0,
       "explain": {
-        "meaning": "투우사 흉내를 내며 장난스럽게 고맙다고 하는 말",
-        "origin": "일본어 '아리가토'와 소를 뜻하는 '규'를 엮은 말장난 '아리가토규시'를 한국식으로 옮겼다고 소개돼요. 정확한 유래는 자료마다 달라요.",
+        "meaning": "'고맙다'와 '투우사'를 엮어 장난스럽게 고맙다고 하는 말",
+        "origin": "일본 개그 콤비 COWCOW의 틱톡 사운드에서 나온 말장난 '아리가토규시'를 한국식으로 옮긴 말이에요. 빨간 겉옷을 건네며 이 말을 하면 상대가 소처럼 달려드는 상황극으로 퍼졌어요.",
         "example": "\"커피 사 줘서 고맙투우사!\""
       },
-      "status": "rising",
+      "status": "hot",
       "addedAt": "2026-11-30",
       "sources": [
         "https://maily.so/trendaword/posts/10z39gklzlw"
-      ]
-    },
-    {
-      "id": "w048",
-      "type": "meaning",
-      "category": "word",
-      "term": "별다줄",
-      "prompt": "이 말, 무슨 뜻일까요?",
-      "context": "\"별다줄이네, 그걸 왜 줄여?\"",
-      "options": [
-        "별을 다 세어 보는 일",
-        "별것을 다 줄여 말한다고 놀리는 말",
-        "별점을 다 올려 주는 일",
-        "별다방 줄임 쿠폰"
-      ],
-      "answer": 1,
-      "explain": {
-        "meaning": "굳이 줄이지 않아도 될 말까지 줄이는 것을 놀리는 말",
-        "origin": "'별것을 다 줄인다'를 줄인 말이에요. 말 자체가 줄임말이라는 점이 재미 포인트예요.",
-        "example": "\"그것까지 줄여? 별다줄이다.\""
-      },
-      "status": "hot",
-      "addedAt": "2026-11-30",
-      "sources": [
-        "https://bravo.etoday.co.kr/view/atc_view/18536",
-        "https://luckyvicky.moamoang.co.kr/trends/slang/"
-      ]
-    },
-    {
-      "id": "w049",
-      "type": "meaning",
-      "category": "word",
-      "term": "킹받다",
-      "prompt": "이 말, 무슨 뜻일까요?",
-      "context": "\"약속 시간에 또 늦었대, 진짜 킹받아.\"",
-      "options": [
-        "매우 기분이 좋아지다",
-        "왕에게서 상을 받다",
-        "높은 점수를 받다",
-        "몹시 화가 나거나 약이 오르다"
-      ],
-      "answer": 3,
-      "explain": {
-        "meaning": "몹시 화가 나거나 약이 오르다",
-        "origin": "'열받다'의 '열'을 '킹'으로 바꿔 강조한 말이라고 설명돼요. 방송인의 입버릇에서 퍼졌다는 이야기도 있지만 확인이 더 필요해요.",
-        "example": "\"이거 보고 진짜 킹받았어.\""
-      },
-      "status": "hot",
-      "addedAt": "2026-11-30",
-      "sources": [
-        "https://maily.so/trendaword/posts/w6ov21jmrk5",
-        "https://luckyvicky.moamoang.co.kr/trends/slang/"
       ]
     },
     {
@@ -1344,202 +1186,21 @@
       "prompt": "이 말, 무슨 뜻일까요?",
       "context": "\"요즘 유행을 모르다니 나 완전 늙크크네.\"",
       "options": [
-        "유행에 뒤처진 자신을 장난스럽게 가리키는 말",
+        "요즘 유행이나 감각에 뒤처진 사람을 장난스럽게 이르는 말",
         "아주 오래된 가게를 칭찬하는 말",
         "나이가 많은 분께 쓰는 존칭",
         "크게 웃는 소리를 흉내 낸 말"
       ],
       "answer": 0,
       "explain": {
-        "meaning": "유행에 뒤처진 자신을 장난스럽게 가리키는 말",
-        "origin": "'영크크'를 뒤집어 만든 표현이에요. 실제 나이와는 상관없이 써요. 친하지 않은 사이에서 남에게 쓰면 조롱으로 들릴 수 있어요.",
+        "meaning": "요즘 유행이나 감각에 뒤처진 사람을 장난스럽게 이르는 말",
+        "origin": "'영크크'의 반대말로 만든 말이에요. 친하지 않은 사이에서 남에게 쓰면 조롱으로 들릴 수 있어요.",
         "example": "\"이 밈을 몰랐다니, 나 늙크크인가 봐.\""
       },
       "status": "rising",
       "addedAt": "2026-11-30",
       "sources": [
-        "https://v.daum.net/v/XD5dikOcGZ?f=p",
-        "https://jab-guyver.co.kr/7461"
-      ]
-    },
-    {
-      "id": "w051",
-      "type": "meaning",
-      "category": "word",
-      "term": "국룰",
-      "prompt": "이 말, 무슨 뜻일까요?",
-      "context": "\"치킨엔 맥주가 국룰이지.\"",
-      "options": [
-        "나라에서 정한 법",
-        "국어 수업의 규칙",
-        "다들 당연하게 여기는 규칙이나 방식",
-        "나만 따르는 습관"
-      ],
-      "answer": 2,
-      "explain": {
-        "meaning": "다들 당연하게 여기는 규칙이나 방식",
-        "origin": "'국민'과 '룰'을 합친 말이에요. 게임 커뮤니티에서 많이 쓰이며 퍼졌다고 해요.",
-        "example": "\"비 오는 날엔 파전이 국룰.\""
-      },
-      "status": "hot",
-      "addedAt": "2026-11-30",
-      "sources": [
-        "https://thewiki.kr/w/%EA%B5%AD%EB%A3%B0",
-        "https://www.yugacrew.com/yugawiki/%EA%B5%AD%EB%A3%B0"
-      ]
-    },
-    {
-      "id": "w052",
-      "type": "meaning",
-      "category": "word",
-      "term": "갑분싸",
-      "prompt": "이 말, 무슨 뜻일까요?",
-      "context": "\"그 얘기 나오자마자 갑분싸 됐어.\"",
-      "options": [
-        "갑자기 분위기가 신나지는 것",
-        "갑자기 비싼 값이 매겨지는 것",
-        "갑자기 음식이 맛있어지는 것",
-        "갑자기 분위기가 싸늘해지는 것"
-      ],
-      "answer": 3,
-      "explain": {
-        "meaning": "여럿이 이야기하다 갑자기 분위기가 싸늘해지는 것",
-        "origin": "'갑자기 분위기 싸해진다'를 줄인 말이에요. 우리말샘에도 줄임말 풀이가 있어요.",
-        "example": "\"농담했는데 아무도 안 웃어서 갑분싸.\""
-      },
-      "status": "hot",
-      "addedAt": "2026-11-30",
-      "sources": [
-        "https://luckyvicky.moamoang.co.kr/trends/slang/",
-        "https://www.yugacrew.com/crewletter/korean-slang-meanings"
-      ]
-    },
-    {
-      "id": "w053",
-      "type": "meaning",
-      "category": "word",
-      "term": "내돈내산",
-      "prompt": "이 말, 무슨 뜻일까요?",
-      "context": "\"이건 협찬 아니고 내돈내산 후기예요.\"",
-      "options": [
-        "내 돈을 내가 빌려준 것",
-        "내 돈으로 내가 직접 산 것",
-        "내가 받은 선물",
-        "내 돈을 모아 두는 일"
-      ],
-      "answer": 1,
-      "explain": {
-        "meaning": "협찬 없이 내 돈으로 직접 산 것",
-        "origin": "'내 돈 주고 내가 산 것'을 줄인 말이에요. 후기 글에서 광고가 아니라는 표시로 자주 써요.",
-        "example": "\"내돈내산이라 솔직하게 말해요.\""
-      },
-      "status": "hot",
-      "addedAt": "2026-11-30",
-      "sources": [
-        "https://luckyvicky.moamoang.co.kr/trends/slang/"
-      ]
-    },
-    {
-      "id": "w054",
-      "type": "meaning",
-      "category": "word",
-      "term": "할많하않",
-      "prompt": "이 말, 무슨 뜻일까요?",
-      "context": "\"그 일은… 할많하않.\"",
-      "options": [
-        "할 말은 많지만 참고 말하지 않겠다는 뜻",
-        "할 일이 많아서 못 한다는 뜻",
-        "할인이 많다는 뜻",
-        "하고 싶은 말이 없다는 뜻"
-      ],
-      "answer": 0,
-      "explain": {
-        "meaning": "할 말은 많지만 참고 하지 않겠다는 말",
-        "origin": "'할 말은 많지만 하지 않겠다'를 줄인 말이에요.",
-        "example": "\"결과요? 할많하않입니다.\""
-      },
-      "status": "hot",
-      "addedAt": "2026-11-30",
-      "sources": [
-        "https://luckyvicky.moamoang.co.kr/trends/slang/"
-      ]
-    },
-    {
-      "id": "w055",
-      "type": "blank",
-      "category": "word",
-      "term": "알잘딱깔센",
-      "prompt": "빈칸에 어울리는 말은?",
-      "context": "\"이번 발표 자료, ___ 해 줄 수 있죠?\"\n\"네, 맡겨 주세요!\"",
-      "options": [
-        "현타",
-        "뇌절",
-        "알잘딱깔센",
-        "케바케"
-      ],
-      "answer": 2,
-      "explain": {
-        "meaning": "알아서, 잘, 딱, 깔끔하고, 센스 있게 일을 처리하는 것",
-        "origin": "'알아서 잘 딱 깔끔하고 센스 있게'의 앞 글자를 딴 말이에요.",
-        "example": "\"알잘딱깔센하게 부탁드려요.\""
-      },
-      "status": "hot",
-      "addedAt": "2026-11-30",
-      "sources": [
-        "https://view.asiae.co.kr/en/article/2023040515303477266",
-        "https://maily.so/trendaword/posts/ye9o000eo8w"
-      ]
-    },
-    {
-      "id": "w056",
-      "type": "blank",
-      "category": "word",
-      "term": "만반잘부",
-      "prompt": "빈칸에 어울리는 말은?",
-      "context": "A: \"새로 온 팀원이에요.\"\nB: \"안녕하세요, ___!\"",
-      "options": [
-        "중얼중얼",
-        "만반잘부",
-        "손절",
-        "인싸"
-      ],
-      "answer": 1,
-      "explain": {
-        "meaning": "만나서 반가워, 잘 부탁해라는 첫 인사",
-        "origin": "'만나서 반가워, 잘 부탁해'를 줄인 말이에요.",
-        "example": "\"만반잘부~ 잘 지내봐요.\""
-      },
-      "status": "hot",
-      "addedAt": "2026-11-30",
-      "sources": [
-        "https://luckyvicky.moamoang.co.kr/trends/slang/",
-        "https://www.yugacrew.com/crewletter/korean-abbreviations-list"
-      ]
-    },
-    {
-      "id": "w057",
-      "type": "blank",
-      "category": "word",
-      "term": "무물",
-      "prompt": "빈칸에 어울리는 말은?",
-      "context": "\"오늘 스토리에서 ___ 받습니다.\"\n\"좋아하는 음식 알려 주세요!\"",
-      "options": [
-        "번쩍",
-        "입덕",
-        "무물",
-        "갓성비"
-      ],
-      "answer": 2,
-      "explain": {
-        "meaning": "SNS에서 무엇이든 물어보라고 하며 질문을 받는 일",
-        "origin": "'무엇이든 물어보세요'를 줄인 말이에요.",
-        "example": "\"오늘 저녁 무물 열어요.\""
-      },
-      "status": "hot",
-      "addedAt": "2026-11-30",
-      "sources": [
-        "https://luckyvicky.moamoang.co.kr/trends/slang/",
-        "https://www.yugacrew.com/crewletter/korean-abbreviations-list"
+        "https://v.daum.net/v/XD5dikOcGZ?f=p"
       ]
     },
     {
@@ -1548,7 +1209,7 @@
       "category": "meme",
       "term": "측측측면샷",
       "prompt": "이게 뭐게?",
-      "context": "눈썹 옆 관자놀이 쪽에 카메라를 바짝 대고 0.5배 광각으로 찍는 사진 스타일. 여행 릴스에 많이 나와요.",
+      "context": "눈썹 옆 관자놀이 쪽에 카메라를 바짝 대고 0.5배 광각으로 찍는 사진 스타일. 인스타그램 릴스에서 유행했어요.",
       "options": [
         "측측측면샷",
         "거울 셀카",
@@ -1558,8 +1219,8 @@
       "answer": 0,
       "explain": {
         "meaning": "스마트폰을 눈썹 옆에 바짝 대고 0.5배 광각으로 찍는 사진",
-        "origin": "'측면샷'을 더 강조한 말이에요. 우스꽝스러운 결과가 밈이 됐어요. 어원은 확인되지 않았어요.",
-        "example": "\"여행 릴스는 요즘 다 측측측면샷이야.\""
+        "origin": "0.5배 광각으로 관자놀이 옆에서 찍는 영상이 인스타그램 릴스에서 퍼졌고, 한 매거진이 '측측측면샷'이라고 소개하면서 이름이 굳었어요.",
+        "example": "\"0.5배로 측측측면샷 찍어 줄게.\""
       },
       "status": "rising",
       "addedAt": "2026-11-30",
@@ -1578,44 +1239,19 @@
         "숏셜링",
         "플래시백",
         "북클럽",
-        "번개팅"
+        "동창회"
       ],
       "answer": 0,
       "explain": {
         "meaning": "짧게 모여 함께 시간을 보내고 부담 없이 헤어지는 일회성 모임",
-        "origin": "'숏'과 '소셜링'을 합친 말이에요. 모임 앱이 인기를 끌며 퍼졌다는 분석이 있어요.",
+        "origin": "'숏폼'과 '소셜링'을 합친 말로, 트렌드 매체 캐릿이 이름 붙였어요. 경도·감튀 모임처럼 짧은 일회성 모임이 인기를 끌며 쓰이게 됐어요.",
         "example": "\"이번 주말엔 감튀 모임 숏셜링 가요.\""
       },
       "status": "rising",
       "addedAt": "2026-11-30",
       "sources": [
-        "https://www.bizhankook.com/bk/article/31792",
+        "https://www.bizhankook.com/articles/31792.html",
         "https://www.careet.net/1843"
-      ]
-    },
-    {
-      "id": "m013",
-      "type": "whatis",
-      "category": "meme",
-      "term": "장투교",
-      "prompt": "이게 뭐게?",
-      "context": "장기 투자를 종교에 빗대 웃기게 표현한 주식 커뮤니티 밈의 이름",
-      "options": [
-        "존버교",
-        "단타교",
-        "물타기교",
-        "장투교"
-      ],
-      "answer": 3,
-      "explain": {
-        "meaning": "장기 투자를 종교처럼 믿고 버티자는 주식 밈",
-        "origin": "'장기투자'에 '-교'를 붙인 말이에요. 기도 끝에 '롱멘'이라고 붙이기도 해요. 투자 권유가 아니라 농담이에요.",
-        "example": "\"종교는 없는데 장투교는 믿어 봅니다.\""
-      },
-      "status": "rising",
-      "addedAt": "2026-11-30",
-      "sources": [
-        "https://maily.so/trendaword/posts/wdr9q167olx"
       ]
     },
     {
@@ -1624,16 +1260,16 @@
       "category": "word",
       "term": "영크크",
       "prompt": "이 말, 지금 써도 될까요?",
-      "context": "\"오늘 코디 영크크한데?\"",
+      "context": "\"배고프다 영크크~\"",
       "options": [
         "지금 쓰는 말이에요",
         "철 지난 말이에요"
       ],
       "answer": 0,
       "explain": {
-        "meaning": "젊고 트렌디한 감각을 가리키는 말",
-        "origin": "코르티스의 'Young Creator Crew'에서 나온 말로, 올해 밈이 됐어요.",
-        "example": "\"그 사진 완전 영크크야.\""
+        "meaning": "코르티스 노래 'Young Creator Crew'를 줄인 말로, 정해진 뜻 없이 말끝에 붙여 노는 밈",
+        "origin": "코르티스가 자신들을 정의한 'Young Creator Crew'로 만든 노래가 중독성 있어 X(트위터)와 챌린지로 퍼졌어요.",
+        "example": "\"퇴근하고 싶다 영크크~\""
       },
       "status": "hot",
       "addedAt": "2026-11-30",
@@ -1656,7 +1292,7 @@
       "answer": 0,
       "explain": {
         "meaning": "상황이 끝났다며 체념할 때 쓰는 말",
-        "origin": "게임 용어 GG를 길게 늘여 장난스럽게 바꾼 말이에요. 배우의 SNS 글로 화제가 됐어요.",
+        "origin": "게임 용어 GG를 장난스럽게 늘인 말이에요. 게임 방송에서 시작돼 짧은 영상으로 퍼졌고, 지금은 게임 밖에서도 써요.",
         "example": "\"시험 망했어, 줴줴이야.\""
       },
       "status": "rising",
@@ -1668,7 +1304,41 @@
     }
   ],
   "issueWeek": {
-    "label": "11월 5주차",
-    "issues": []
+    "label": "11월 4주차",
+    "issues": [
+      {
+        "id": "i2026w48a",
+        "title": "AI로 만든 노래, 멜론 톱100 첫 1위",
+        "lines": [
+          "AI로 작곡과 보컬을 만든 '머무르'의 '꿈꾸던 어른이 되었나요?'가 11월 13일 멜론 톱100 1위에 올랐어요.",
+          "6월에 나온 곡이 약 다섯 달 만에 인기 아이돌 곡들을 제친 데다 AI 곡으로는 처음이라 화제가 됐어요.",
+          "AI 음악의 권리와 수익 분배 기준을 어떻게 세울지 논의가 이어지고 있어요."
+        ],
+        "sourceName": "주간경향",
+        "sourceUrl": "https://weekly.khan.co.kr/article/202611132235001"
+      },
+      {
+        "id": "i2026w48b",
+        "title": "'억랩', K팝의 맛일까 흠일까",
+        "lines": [
+          "곡 중간에 끼어든 듯한 랩 파트를 가리키는 '억랩'을 두고 의견이 갈리고 있어요.",
+          "원래는 비판하는 말이었는데, 억랩 모음 영상이 6일 만에 조회수 147만 회를 기록하며 즐기는 분위기도 커졌어요.",
+          "K팝의 특징으로 받아들이는 시각과 곡 흐름을 해친다는 시각이 함께 나오고 있어요."
+        ],
+        "sourceName": "더팩트",
+        "sourceUrl": "https://news.tf.co.kr/read/ogmeta/2388776.htm"
+      },
+      {
+        "id": "i2026w48c",
+        "title": "'극장판 치이카와', 개봉 47일째 일일 1위",
+        "lines": [
+          "'극장판 치이카와: 인어 섬의 비밀'이 11월 15일까지 누적 294만 9,096명을 기록해 올해 흥행 9위에 올랐어요.",
+          "개봉 47일째에도 일일 박스오피스 1위를 지킨 점이 눈길을 끌었어요.",
+          "8위 '토이 스토리 5'와는 2,192명 차이이고, 300만 명까지는 약 5만 명이 남았어요."
+        ],
+        "sourceName": "톱스타뉴스",
+        "sourceUrl": "https://www.topstarnews.net/news/articleView.html?idxno=16277433"
+      }
+    ]
   }
 }
