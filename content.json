@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-11-30",
+  "updatedAt": "2026-12-18",
   "questions": [
     {
       "id": "w001",
@@ -1301,43 +1301,421 @@
         "https://www.wikitree.co.kr/articles/1175274",
         "https://luckyvicky.moamoang.co.kr/trends/slang/"
       ]
+    },
+    {
+      "id": "w061",
+      "type": "meaning",
+      "category": "word",
+      "term": "잼얘",
+      "prompt": "이 말, 무슨 뜻일까요?",
+      "context": "\"요즘 잼얘 없냐?\"",
+      "options": [
+        "잼을 바른 빵 이야기",
+        "잠깐 얘기 좀 하자는 말",
+        "재미있는 이야기",
+        "재미없는 영화 이야기"
+      ],
+      "answer": 2,
+      "explain": {
+        "meaning": "재미있는 이야깃거리",
+        "origin": "'재미있는 이야기'를 줄인 말이에요. 2021년 무렵 SNS에서 퍼지기 시작한 것으로 알려져 있어요.",
+        "example": "\"잼얘 있으면 하나만 풀어줘.\""
+      },
+      "status": "rising",
+      "addedAt": "2026-12-18",
+      "sources": [
+        "https://www.yugacrew.com/yugawiki/%EC%9E%BC%EC%96%98",
+        "https://luckyvicky.moamoang.co.kr/trends/slang/"
+      ]
+    },
+    {
+      "id": "w062",
+      "type": "meaning",
+      "category": "word",
+      "term": "고능하다",
+      "prompt": "이 말, 무슨 뜻일까요?",
+      "context": "\"이걸 이렇게 푼다고? 너 진짜 고능하다.\"",
+      "options": [
+        "똑똑하고 요령 있게 잘 해냈다고 칭찬하는 말",
+        "키가 아주 크다는 말",
+        "능력이 부족하다고 놀리는 말",
+        "고급스럽고 능청스럽다는 말"
+      ],
+      "answer": 0,
+      "explain": {
+        "meaning": "똑똑하다, 요령 있게 잘한다는 칭찬",
+        "origin": "지능이 높은 사람을 가리키는 '고능아'가 게임 방송과 커뮤니티에서 쓰이다 형용사로 굳어진 것으로 알려져 있어요. 정확한 출처는 분명하지 않아요.",
+        "example": "\"냉동해 두는 방법까지 알다니, 고능하네요.\""
+      },
+      "status": "rising",
+      "addedAt": "2026-12-18",
+      "sources": [
+        "https://www.yugacrew.com/yugawiki/%EA%B3%A0%EB%8A%A5%ED%95%98%EB%8B%A4",
+        "https://luckyvicky.moamoang.co.kr/trends/slang/"
+      ]
+    },
+    {
+      "id": "w063",
+      "type": "meaning",
+      "category": "word",
+      "term": "난리자베스",
+      "prompt": "이 말, 무슨 뜻일까요?",
+      "context": "\"오늘 퇴근길 지하철 진짜 난리자베스였어.\"",
+      "options": [
+        "영국 여왕의 이름을 부르는 말",
+        "조용하고 평온하다는 말",
+        "난로를 뜻하는 외래어",
+        "'난리 났다'를 재치 있게 바꿔 부르는 말"
+      ],
+      "answer": 3,
+      "explain": {
+        "meaning": "놀랍거나 어수선한 상황을 호들갑스럽게 강조하는 말",
+        "origin": "2026년 초부터 퍼진 말이에요. 정확한 유래는 확인되지 않았어요.",
+        "example": "\"최애 직캠이 난리자베스예요.\""
+      },
+      "status": "hot",
+      "addedAt": "2026-12-18",
+      "sources": [
+        "https://maily.so/trendaword/posts/10z30lgjzlw",
+        "https://luckyvicky.moamoang.co.kr/trends/slang/"
+      ]
+    },
+    {
+      "id": "w064",
+      "type": "meaning",
+      "category": "word",
+      "term": "킹받다",
+      "prompt": "이 말, 무슨 뜻일까요?",
+      "context": "\"약속 시간에 또 늦었대. 진짜 킹받네.\"",
+      "options": [
+        "임금님에게 상을 받다",
+        "몹시 화가 나거나 약이 오르다",
+        "기분이 아주 좋아지다",
+        "졸려서 눈이 감기다"
+      ],
+      "answer": 1,
+      "explain": {
+        "meaning": "몹시 화가 나거나 흥분하다",
+        "origin": "'열받다'의 '열'을 '킹'으로 바꿔 강조한 말이에요.",
+        "example": "\"갑자기 약속 취소? 킹받네.\""
+      },
+      "status": "hot",
+      "addedAt": "2026-12-18",
+      "sources": [
+        "https://luckyvicky.moamoang.co.kr/trends/slang/"
+      ]
+    },
+    {
+      "id": "w065",
+      "type": "meaning",
+      "category": "word",
+      "term": "갑분싸",
+      "prompt": "이 말, 무슨 뜻일까요?",
+      "context": "\"그 얘기 꺼내자마자 갑분싸 됐어.\"",
+      "options": [
+        "갑자기 분위기가 신나진다는 말",
+        "갑자기 배가 고파진다는 말",
+        "갑자기 분위기가 싸해진다는 말",
+        "갑자기 분장하고 나타난다는 말"
+      ],
+      "answer": 2,
+      "explain": {
+        "meaning": "대화 중 갑자기 분위기가 어색하고 차가워진다",
+        "origin": "'갑자기 분위기 싸해진다'를 줄인 말이에요.",
+        "example": "\"조용한 회의실에서 알림이 울려서 갑분싸.\""
+      },
+      "status": "hot",
+      "addedAt": "2026-12-18",
+      "sources": [
+        "https://luckyvicky.moamoang.co.kr/trends/slang/"
+      ]
+    },
+    {
+      "id": "m013",
+      "type": "meaning",
+      "category": "meme",
+      "term": "거제 야호",
+      "prompt": "이 말, 무슨 뜻일까요?",
+      "context": "\"거제~ 야호~\" (짧은 영상 속 인사)",
+      "options": [
+        "특별한 뜻보다 말맛과 포즈를 따라 하며 즐기는 유행어",
+        "거제 지역 방언으로 '축하해'라는 뜻",
+        "거제 특산물을 파는 광고 문구",
+        "산 정상에서 외치는 인사말"
+      ],
+      "answer": 0,
+      "explain": {
+        "meaning": "뜻을 따지기보다 말맛과 포즈를 따라 하며 즐기는 밈",
+        "origin": "걸그룹 리센느 원이의 유튜브 영상에서 나온 멘트가 숏폼에서 퍼졌어요. 이후 리센느는 거제시 홍보대사로도 위촉됐어요.",
+        "example": "\"친구들이랑 인증샷 찍으면서 거제 야호 했어요.\""
+      },
+      "status": "hot",
+      "addedAt": "2026-12-18",
+      "sources": [
+        "https://v.daum.net/v/20260530000221158",
+        "https://luckyvicky.moamoang.co.kr/trends/slang/"
+      ]
+    },
+    {
+      "id": "m014",
+      "type": "meaning",
+      "category": "meme",
+      "term": "미혼앤비혼",
+      "prompt": "이 말, 무슨 뜻일까요?",
+      "context": "\"미혼앤비혼~ 미혼앤비혼~ 자꾸 귀에 맴돌아.\"",
+      "options": [
+        "결혼 여부를 묻는 설문 항목",
+        "혼자 사는 사람들의 모임 이름",
+        "비혼을 응원하는 캠페인 구호",
+        "노래 후렴의 영어 가사가 한국어처럼 들려서 생긴 말장난"
+      ],
+      "answer": 3,
+      "explain": {
+        "meaning": "실제 가사와 다르게 한국어처럼 들리는 말장난",
+        "origin": "A2O LITE 데뷔곡 'NEON'의 후렴 'Neon and beyond'가 이렇게 들린다는 반응에서 시작됐어요. 이런 현상을 '몬더그린'이라고 해요.",
+        "example": "\"후렴이 미혼앤비혼으로만 들려요.\""
+      },
+      "status": "hot",
+      "addedAt": "2026-12-18",
+      "sources": [
+        "https://maily.so/trendaword/posts/xyowydd0z28",
+        "https://luckyvicky.moamoang.co.kr/trends/slang/"
+      ]
+    },
+    {
+      "id": "w066",
+      "type": "blank",
+      "category": "word",
+      "term": "할많하않",
+      "prompt": "빈칸에 어울리는 말은?",
+      "context": "A: \"회의 때 하고 싶은 말 많았잖아.\"\nB: \"___. 그냥 넘어가자.\"",
+      "options": [
+        "말이 많네",
+        "할많하않",
+        "아무래도",
+        "그럼에도"
+      ],
+      "answer": 1,
+      "explain": {
+        "meaning": "할 말은 많지만 참겠다",
+        "origin": "'할 말은 많지만 하지 않겠다'를 줄인 말이에요.",
+        "example": "\"그 일은 할많하않이에요.\""
+      },
+      "status": "hot",
+      "addedAt": "2026-12-18",
+      "sources": [
+        "https://luckyvicky.moamoang.co.kr/trends/slang/"
+      ]
+    },
+    {
+      "id": "w067",
+      "type": "blank",
+      "category": "word",
+      "term": "내돈내산",
+      "prompt": "빈칸에 어울리는 말은?",
+      "context": "A: \"이 청소기 광고 아니야?\"\nB: \"광고 아냐, ___이야. 진짜 좋아.\"",
+      "options": [
+        "내돈내산",
+        "공짜 선물",
+        "협찬",
+        "체험단"
+      ],
+      "answer": 0,
+      "explain": {
+        "meaning": "협찬 없이 내 돈으로 직접 샀다",
+        "origin": "'내 돈 주고 내가 산 것'을 줄인 말이에요.",
+        "example": "\"이건 내돈내산 후기예요.\""
+      },
+      "status": "hot",
+      "addedAt": "2026-12-18",
+      "sources": [
+        "https://luckyvicky.moamoang.co.kr/trends/slang/"
+      ]
+    },
+    {
+      "id": "w068",
+      "type": "blank",
+      "category": "word",
+      "term": "알잘딱깔센",
+      "prompt": "빈칸에 어울리는 말은?",
+      "context": "A: \"말도 안 했는데 자료를 다 정리해놨네?\"\nB: \"응, 동료가 ___하게 해놨더라.\"",
+      "options": [
+        "어리바리",
+        "뒤죽박죽",
+        "알잘딱깔센",
+        "흐리멍덩"
+      ],
+      "answer": 2,
+      "explain": {
+        "meaning": "말하지 않아도 눈치껏 깔끔하게 잘 처리한다",
+        "origin": "'알아서, 잘, 딱, 깔끔하고, 센스 있게'를 줄인 말이에요.",
+        "example": "\"알잘딱깔센하게 부탁해요.\""
+      },
+      "status": "hot",
+      "addedAt": "2026-12-18",
+      "sources": [
+        "https://luckyvicky.moamoang.co.kr/trends/slang/"
+      ]
+    },
+    {
+      "id": "w069",
+      "type": "whatis",
+      "category": "word",
+      "term": "밍글링",
+      "prompt": "이게 뭐게?",
+      "context": "송년회에서 한자리에 앉아 있지 않고 돌아다니며 여러 사람과 골고루 인사하고 이야기하는 시간",
+      "options": [
+        "건배사",
+        "뒤풀이",
+        "마니또",
+        "밍글링"
+      ],
+      "answer": 3,
+      "explain": {
+        "meaning": "모임에서 여러 사람과 골고루 어울려 이야기를 나누는 것",
+        "origin": "영어 'mingle'에서 온 말이에요. 국립국어원은 '어울림'으로 다듬어 쓰자고 했어요.",
+        "example": "\"송년회 밍글링 시간에 새 사람을 많이 만났어요.\""
+      },
+      "status": "rising",
+      "addedAt": "2026-12-18",
+      "sources": [
+        "https://bravo.etoday.co.kr/view/atc_view/20602"
+      ]
+    },
+    {
+      "id": "w070",
+      "type": "whatis",
+      "category": "word",
+      "term": "브레인롯",
+      "prompt": "이게 뭐게?",
+      "context": "시시한 온라인 영상을 계속 보다가 머리가 멍해진 것 같은 상태",
+      "options": [
+        "번아웃",
+        "브레인롯",
+        "멘붕",
+        "현타"
+      ],
+      "answer": 1,
+      "explain": {
+        "meaning": "저품질 온라인 콘텐츠를 너무 많이 봐서 머리가 멍해진 상태",
+        "origin": "영어 'brain rot'(뇌 썩음)에서 왔어요. 옥스퍼드대 출판부가 2024년 올해의 단어로 골랐어요.",
+        "example": "\"쇼츠만 봤더니 브레인롯 왔어.\""
+      },
+      "status": "hot",
+      "addedAt": "2026-12-18",
+      "sources": [
+        "https://corp.oup.com/news/brain-rot-n",
+        "https://luckyvicky.moamoang.co.kr/trends/slang/"
+      ]
+    },
+    {
+      "id": "m015",
+      "type": "whatis",
+      "category": "meme",
+      "term": "식스세븐",
+      "prompt": "이게 뭐게?",
+      "context": "정해진 뜻 없이 숫자 두 개를 외치며 손바닥을 위아래로 흔드는 유행",
+      "options": [
+        "식스세븐",
+        "하이파이브",
+        "따봉",
+        "손하트"
+      ],
+      "answer": 0,
+      "explain": {
+        "meaning": "뜻 없이 따라 하는 재미로 즐기는 숫자 밈",
+        "origin": "미국 래퍼 스크릴라의 곡 'Doot Doot (6 7)'에서 시작됐어요. 가수 본인도 뜻은 정해져 있지 않다고 했어요.",
+        "example": "\"교실에서 다들 식스세븐 하고 있어요.\""
+      },
+      "status": "hot",
+      "addedAt": "2026-12-18",
+      "sources": [
+        "https://whyy.org/articles/meaning-6-7-skrilla-philadelphia/",
+        "https://luckyvicky.moamoang.co.kr/trends/slang/"
+      ]
+    },
+    {
+      "id": "w071",
+      "type": "alive",
+      "category": "word",
+      "term": "갓생",
+      "prompt": "이 말, 지금 써도 될까요?",
+      "context": "\"올해는 갓생 살기로 했어.\"",
+      "options": [
+        "지금 쓰는 말이에요",
+        "철 지난 말이에요"
+      ],
+      "answer": 0,
+      "explain": {
+        "meaning": "부지런하고 알차게 사는 삶",
+        "origin": "'갓(God)'과 '인생'을 합친 말이에요. 지금도 널리 쓰이는 말로 꼽혀요.",
+        "example": "\"새벽 운동 시작, 갓생 간다.\""
+      },
+      "status": "hot",
+      "addedAt": "2026-12-18",
+      "sources": [
+        "https://luckyvicky.moamoang.co.kr/trends/slang/"
+      ]
+    },
+    {
+      "id": "w072",
+      "type": "alive",
+      "category": "word",
+      "term": "얼죽아",
+      "prompt": "이 말, 지금 써도 될까요?",
+      "context": "\"한겨울에도 얼죽아지.\"",
+      "options": [
+        "지금 쓰는 말이에요",
+        "철 지난 말이에요"
+      ],
+      "answer": 0,
+      "explain": {
+        "meaning": "추워도 차가운 아이스 음료를 마시는 것",
+        "origin": "'얼어 죽어도 아이스'를 줄인 말이에요. 지금도 널리 쓰이는 말로 꼽혀요.",
+        "example": "\"눈 오는데도 얼죽아 주문!\""
+      },
+      "status": "hot",
+      "addedAt": "2026-12-18",
+      "sources": [
+        "https://luckyvicky.moamoang.co.kr/trends/slang/"
+      ]
     }
   ],
   "issueWeek": {
-    "label": "11월 4주차",
+    "label": "12월 3주차",
     "issues": [
       {
-        "id": "i2026w48a",
-        "title": "AI로 만든 노래, 멜론 톱100 첫 1위",
+        "id": "i2026w51a",
+        "title": "영화 '폭설', 개봉 4주차 주말 1위",
         "lines": [
-          "AI로 작곡과 보컬을 만든 '머무르'의 '꿈꾸던 어른이 되었나요?'가 11월 13일 멜론 톱100 1위에 올랐어요.",
-          "6월에 나온 곡이 약 다섯 달 만에 인기 아이돌 곡들을 제친 데다 AI 곡으로는 처음이라 화제가 됐어요.",
-          "AI 음악의 권리와 수익 분배 기준을 어떻게 세울지 논의가 이어지고 있어요."
+          "미스터리 영화 '폭설'이 12월 11~13일 주말 11만 1,769명을 모아 박스오피스 1위에 올랐어요.",
+          "11월 18일에 개봉한 뒤 4주차에도 1위를 지켰고, 누적 관객은 130만 8,070명이에요.",
+          "2위는 극장판 짱구는 못말려(누적 34만 3,372명), 3위는 극장판 치이카와(누적 328만 9,528명)예요."
         ],
-        "sourceName": "주간경향",
-        "sourceUrl": "https://weekly.khan.co.kr/article/202611132235001"
+        "sourceName": "일간스포츠",
+        "sourceUrl": "https://isplus.com/article/view/isp202612140011"
       },
       {
-        "id": "i2026w48b",
-        "title": "'억랩', K팝의 맛일까 흠일까",
+        "id": "i2026w51b",
+        "title": "ILLIT 'You're Under Arrest', 3주 연속 1위",
         "lines": [
-          "곡 중간에 끼어든 듯한 랩 파트를 가리키는 '억랩'을 두고 의견이 갈리고 있어요.",
-          "원래는 비판하는 말이었는데, 억랩 모음 영상이 6일 만에 조회수 147만 회를 기록하며 즐기는 분위기도 커졌어요.",
-          "K팝의 특징으로 받아들이는 시각과 곡 흐름을 해친다는 시각이 함께 나오고 있어요."
+          "ILLIT의 'You're Under Arrest'가 Soompi 주간 K팝 차트에서 3주 연속 1위를 지켰어요.",
+          "상위 3곡이 지난주와 같고 신곡이 10위 안에 들어오지 못할 만큼 안정적인 흐름이에요.",
+          "2위는 RESCENE의 'With', 3위는 A2O LITE의 'NEON'이에요. 이 차트는 Soompi가 자체 방식으로 집계한 순위예요."
         ],
-        "sourceName": "더팩트",
-        "sourceUrl": "https://news.tf.co.kr/read/ogmeta/2388776.htm"
+        "sourceName": "Soompi",
+        "sourceUrl": "https://www.soompi.com/article/1896698wpp/soompis-k-pop-music-chart-2026-december-week-3"
       },
       {
-        "id": "i2026w48c",
-        "title": "'극장판 치이카와', 개봉 47일째 일일 1위",
+        "id": "i2026w51c",
+        "title": "BIGBANG 'GiiiRIP', 차트 상위권 진입",
         "lines": [
-          "'극장판 치이카와: 인어 섬의 비밀'이 11월 15일까지 누적 294만 9,096명을 기록해 올해 흥행 9위에 올랐어요.",
-          "개봉 47일째에도 일일 박스오피스 1위를 지킨 점이 눈길을 끌었어요.",
-          "8위 '토이 스토리 5'와는 2,192명 차이이고, 300만 명까지는 약 5만 명이 남았어요."
+          "BIGBANG의 'GiiiRIP'이 Soompi 주간 K팝 차트 10위 안으로 들어왔어요.",
+          "2주차 차트에서 8계단 올라 9위에 오른 뒤, 3주차에 4계단 더 올라 5위가 됐어요.",
+          "현재 순위 5위는 이 곡의 최고 순위예요."
         ],
-        "sourceName": "톱스타뉴스",
-        "sourceUrl": "https://www.topstarnews.net/news/articleView.html?idxno=16277433"
+        "sourceName": "Soompi",
+        "sourceUrl": "https://www.soompi.com/article/1896698wpp/soompis-k-pop-music-chart-2026-december-week-3"
       }
     ]
   }
